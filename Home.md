@@ -1,3 +1,4 @@
+
 ## Solution structure
 
 The following projects form part of the solution.
