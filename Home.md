@@ -1,11 +1,10 @@
-
 ## Solution structure
 
 The following projects form part of the solution.
 
 * **RobustGeometry** - main library containing:
   *  **Predicates** - C# port of Shewchuk's exact arithmetic and geometric predicates.
-  *  **HalfedgeMesh** - data structure for polygon mesh representation (TODO)
+  *  **HalfedgeMesh** - data structure for polygon mesh representation
   *  **Triangulation** - Delaunay triangulation routines (TODO)
 
 * **RobustGeometry.Test**  - unit test library, with various helpers. Also contains:
@@ -13,6 +12,8 @@ The following projects form part of the solution.
   *  Printing and parsing of binary floating-point representations.
 
 * **RobustGeometry.Wpf** - Integration with WPF and WPF 3D for visualization (TODO)
+
+* **RobustGeometry.Viewer**
 
 ## Exact arithmetic and floating-point in .NET
 
