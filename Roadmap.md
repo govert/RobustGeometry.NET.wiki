@@ -21,7 +21,7 @@ Basic surface mesh processing
  - Collapse small triangles (rule for updating traits? / rule for re-triangulation?)
  - Insert extra points (rule for updating traits? / rule for re-triangulation?)
  - Low pass / spike filter
- - Jump line detection
+ - Identify smoothing groups and crease on the surface
  - Resampling to regular grid
 
 Normals
