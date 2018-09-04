@@ -131,7 +131,7 @@ This means that explicit casting cannot ensure that the floating-point arithmeti
 
 ## A few more .NET floating-point notes
 
-* Machine epsilon vs. System.Double.Epsilon. This must have been a mistake in the original .NET library implementation. System.Double.Epsilon represents the smallest double larger than 0, a value that does not seem useful. Many numerical algorithms depend in the *machine epsilon*, which is the smallest double that that, when added to 1.0, gives a double not equal to 1.0. When converting code to C#, never use System.Double.Epsilon.
+* Machine epsilon vs. System.Double.Epsilon. This must have been a mistake in the original .NET library implementation. System.Double.Epsilon represents the smallest double larger than 0, a value that does not seem useful. Many numerical algorithms depend in the *machine epsilon*, which is the smallest double that, when added to 1.0, gives a double not equal to 1.0. When converting code to C#, never use System.Double.Epsilon.
 
 * Math.Round rounds to even.
 
